@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0072B2;
+  --color-secondary: #E69F00;
+  --color-accent: #009E73;
+  --color-sky: #56B4E9;
+  --color-warn: #D55E00;
+  --color-bg: #F4F6F9;
+  --color-surface: #FFFFFF;
+  --color-text: #1A1A2E;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
